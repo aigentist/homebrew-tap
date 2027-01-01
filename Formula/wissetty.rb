@@ -6,23 +6,23 @@ class Wissetty < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aigentist/wissetty/releases/download/v1.2.0/wissetty-aarch64-apple-darwin"
-      sha256 "03d26752df72024323f39725fe4be31dbf4b21ebe6bb41d410a534f4cb684c5e"
+      url "https://github.com/aigentist/wissetty/releases/download/v1.3.0/wissetty-aarch64-apple-darwin"
+      sha256 "5a6dfd795d8973127bdf4a046a44813303f99e55313218dc14ae0f8f84bca4b2"
     end
     on_intel do
-      url "https://github.com/aigentist/wissetty/releases/download/v1.2.0/wissetty-x86_64-apple-darwin"
-      sha256 "8611357e1ea6cd1fae7144bc3bd345832262a7b26899818daaa18fbf6de71d5f"
+      url "https://github.com/aigentist/wissetty/releases/download/v1.3.0/wissetty-x86_64-apple-darwin"
+      sha256 "af68bb0a98f33e61f5567188af56be71c191955fa458e31d7257730d495619d0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aigentist/wissetty/releases/download/v1.2.0/wissetty-aarch64-unknown-linux-musl"
-      sha256 "9a301682b0265bc558d3caeb25b3cce71472a2ba27b2a044029917df3fcb4545"
+      url "https://github.com/aigentist/wissetty/releases/download/v1.3.0/wissetty-aarch64-unknown-linux-musl"
+      sha256 "a66a020668a61564e3c4140768468fbfddaf313d9266799690a9575b9f5b598d"
     end
     on_intel do
-      url "https://github.com/aigentist/wissetty/releases/download/v1.2.0/wissetty-x86_64-unknown-linux-musl"
-      sha256 "676c163863669b517b1da817e4277168dd54b01b8763808eea8fd20a6e76b309"
+      url "https://github.com/aigentist/wissetty/releases/download/v1.3.0/wissetty-x86_64-unknown-linux-musl"
+      sha256 "50952c4013b03618052be0f36b95f92f3ca7b632f9e052c19187aed241c530b9"
     end
   end
 
